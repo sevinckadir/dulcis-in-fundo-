@@ -1,9 +1,9 @@
-// Copy the Firebase Web App configuration from Firebase Console.
+// Firebase Web App configuration for LA TAVOLA VERDE.
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyBEPwcs9O798FVaiz0C35iZwvrTOXP8E7I",
+  authDomain: "sevinckadir-la-tavola-verde.firebaseapp.com",
+  projectId: "sevinckadir-la-tavola-verde",
+  storageBucket: "sevinckadir-la-tavola-verde.firebasestorage.app",
+  messagingSenderId: "368929909209",
+  appId: "1:368929909209:web:b5e47e4acd2c631c32d1c8"
 };
