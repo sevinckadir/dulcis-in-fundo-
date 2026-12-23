@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Classroom demo ONLY. This permits public access. Use Firebase Authentication
+    // and role-based security rules before storing real restaurant/customer data.
+    match /{document=**} { allow read, write: if true; }
+  }
+}
